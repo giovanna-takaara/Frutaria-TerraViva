@@ -1,4 +1,4 @@
-import "../styles/button.css"
+import "../styles/Button.css"
 
 interface IButtonProps {
     text: string;
